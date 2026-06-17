@@ -144,3 +144,6 @@ Current project structure:
 ├── requirement.txt
 └── solution_description.md
 ```
+
+## AI use
+Copilot was used in code orchestration.
